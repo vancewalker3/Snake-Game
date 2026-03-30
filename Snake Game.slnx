@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Snake Game/Snake Game.vcxproj" Id="fb6f9871-433a-4ea0-92b5-f370989c77d0" />
+</Solution>
